@@ -1,6 +1,8 @@
 # Bat-Sinal
 
-Aplicativo mobile demonstrativo desenvolvido em React Native. A experiência tem uma tela inicial para abrir o chamado e um formulário para preencher os dados de contato, a descrição e a localização.
+> Projeto desenvolvido como entrega do desafio **[Recrie um app de Bat-Sinal](https://web.dio.me/lab/desafio-do-bat-sinal-1/learning/6d0df5dc-0f1b-4ee2-add6-a5e34a44dea8)**, da formação **[React Native Developer da DIO](https://web.dio.me/track/formacao-react-native-developer)**.
+
+Esta solução recria a interface mobile do desafio com React Native e Expo. O fluxo inclui uma tela inicial para abrir o chamado e um formulário para informar contato, localização e observações.
 
 O visual usa tema claro com identidade monocromática em preto e branco.
 
