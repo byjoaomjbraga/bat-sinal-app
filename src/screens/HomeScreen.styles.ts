@@ -1,0 +1,130 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  safeArea: {
+    flex: 1,
+    backgroundColor: '#141414',
+  },
+  screen: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 26,
+    paddingTop: 32,
+    paddingBottom: 20,
+  },
+  header: {
+    alignItems: 'center',
+  },
+  eyebrow: {
+    color: '#A5A5A5',
+    fontSize: 10,
+    fontWeight: '700',
+    letterSpacing: 1.8,
+    textAlign: 'center',
+  },
+  title: {
+    color: '#FF9018',
+    fontSize: 36,
+    fontWeight: '900',
+    letterSpacing: 4,
+    marginTop: 12,
+  },
+  subtitle: {
+    color: '#B8B8B8',
+    fontSize: 15,
+    marginTop: 7,
+  },
+  projection: {
+    width: '100%',
+    height: 310,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  outerHalo: {
+    position: 'absolute',
+    width: 286,
+    height: 286,
+    borderRadius: 143,
+    borderWidth: 1,
+    borderColor: '#FF90181A',
+    backgroundColor: '#FF901808',
+  },
+  outerHaloActive: {
+    borderColor: '#FF901870',
+    backgroundColor: '#FF901820',
+    shadowColor: '#FF9018',
+    shadowOpacity: 0.5,
+    shadowRadius: 34,
+    elevation: 18,
+  },
+  innerHalo: {
+    position: 'absolute',
+    width: 238,
+    height: 238,
+    borderRadius: 119,
+    borderWidth: 1,
+    borderColor: '#FFFFFF0C',
+  },
+  innerHaloActive: {
+    borderColor: '#FF901840',
+  },
+  emblemFrame: {
+    width: 198,
+    height: 198,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: 99,
+    borderWidth: 1,
+    borderColor: '#393939',
+    backgroundColor: '#1D1D1D',
+  },
+  emblemFrameActive: {
+    borderColor: '#FF9018',
+    backgroundColor: '#FF9018',
+  },
+  emblem: {
+    width: 164,
+    height: 94,
+  },
+  controls: {
+    width: '100%',
+    alignItems: 'center',
+  },
+  statusRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 18,
+  },
+  statusDot: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    marginRight: 9,
+    backgroundColor: '#666666',
+  },
+  statusDotActive: {
+    backgroundColor: '#FF9018',
+  },
+  statusText: {
+    color: '#D1D1D1',
+    fontSize: 11,
+    fontWeight: '700',
+    letterSpacing: 1.4,
+  },
+  helperText: {
+    minHeight: 36,
+    color: '#A5A5A5',
+    fontSize: 13,
+    lineHeight: 19,
+    textAlign: 'center',
+    marginTop: 14,
+  },
+  footer: {
+    color: '#777777',
+    fontSize: 9,
+    fontWeight: '700',
+    letterSpacing: 1.5,
+    textAlign: 'center',
+  },
+});
