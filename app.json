@@ -1,21 +1,21 @@
 {
   "expo": {
-    "name": "Bat-Sinal",
+    "name": "Bat Sinal",
     "slug": "bat-sinal-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "userInterfaceStyle": "dark",
-    "backgroundColor": "#141414",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
     "icon": "./assets/logo.png",
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/logo.png",
-        "backgroundColor": "#FF9018"
+        "foregroundImage": "./assets/logo.png"
       },
       "package": "com.joaomjbraga.batsinalapp"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.joaomjbraga.batsinalapp"
     },
     "plugins": [
       [
@@ -23,8 +23,7 @@
         {
           "image": "./assets/logo.png",
           "imageWidth": 220,
-          "resizeMode": "contain",
-          "backgroundColor": "#FF9018"
+          "resizeMode": "contain"
         }
       ]
     ]

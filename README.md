@@ -1,16 +1,31 @@
 # Bat-Sinal
 
-Aplicativo mobile demonstrativo desenvolvido em React Native. A interface permite acionar e desligar o Bat-Sinal, acompanhar o status de Gotham e ver o emblema animado enquanto o sinal está ativo.
+Aplicativo mobile demonstrativo desenvolvido em React Native. A experiência tem uma tela inicial para abrir o chamado e um formulário para preencher os dados de contato, a descrição e a localização.
 
-O visual usa uma identidade em preto, grafite e laranja, inspirada na imagem de referência.
+O visual usa tema claro com identidade monocromática em preto e branco.
 
-> A interação é apenas visual: o app não envia alertas nem aciona dispositivos externos.
+> O formulário é demonstrativo: não envia nem armazena dados e não aciona dispositivos externos.
+
+## Capturas de tela
+
+<table>
+  <tr>
+    <td align="center">
+      <strong>Tela inicial</strong><br />
+      <img src=".github/tela1.jpg" alt="Tela inicial do app Bat-Sinal" width="280" />
+    </td>
+    <td align="center">
+      <strong>Formulário de contato</strong><br />
+      <img src=".github/tela2.jpg" alt="Formulário de contato do app Bat-Sinal" width="280" />
+    </td>
+  </tr>
+</table>
 
 ## Funcionalidades
 
-- Alternar o Bat-Sinal entre ligado e desligado.
-- Atualizar o status e as mensagens da tela conforme o estado do sinal.
-- Animar o emblema enquanto o sinal está ativo.
+- Tela inicial com a logo e o botão para iniciar um chamado.
+- Formulário com nome, telefone para contato, localização atual e observação.
+- Validação dos campos obrigatórios e retorno visual ao enviar.
 - Usar a logo do projeto no ícone do app, na tela de abertura e na tela inicial.
 
 ## Tecnologias
@@ -18,7 +33,7 @@ O visual usa uma identidade em preto, grafite e laranja, inspirada na imagem de 
 - React Native
 - Expo
 - TypeScript
-- React Native Animated
+- React Native TextInput
 
 ## Pré-requisitos
 
@@ -68,8 +83,13 @@ npm run typecheck
 │   │   ├── BatSignalButton.styles.ts
 │   │   └── BatSignalButton.tsx
 │   └── screens/
+│       ├── ContactFormScreen.styles.ts
+│       ├── ContactFormScreen.tsx
 │       ├── HomeScreen.styles.ts
 │       └── HomeScreen.tsx
+├── .github/
+│   ├── tela1.jpg
+│   └── tela2.jpg
 ├── App.tsx
 ├── app.json
 ├── package.json

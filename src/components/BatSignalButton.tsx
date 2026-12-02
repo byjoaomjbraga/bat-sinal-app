@@ -3,29 +3,27 @@ import { Pressable, Text } from 'react-native';
 import { styles } from './BatSignalButton.styles';
 
 interface BatSignalButtonProps {
-  active: boolean;
+  label: string;
   onPress: () => void;
+  accessibilityLabel?: string;
 }
 
 export default function BatSignalButton({
-  active,
+  label,
   onPress,
+  accessibilityLabel = label,
 }: BatSignalButtonProps) {
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={active ? 'Desligar o Bat-Sinal' : 'Acionar o Bat-Sinal'}
-      accessibilityState={{ selected: active }}
+      accessibilityLabel={accessibilityLabel}
       onPress={onPress}
       style={({ pressed }) => [
         styles.button,
-        active && styles.buttonActive,
         pressed && styles.buttonPressed,
       ]}
     >
-      <Text style={[styles.label, active && styles.labelActive]}>
-        {active ? 'DESLIGAR O SINAL' : 'ACIONAR O BAT-SINAL'}
-      </Text>
+      <Text style={styles.label}>{label}</Text>
     </Pressable>
   );
 }
